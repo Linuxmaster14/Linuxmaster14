@@ -22,12 +22,12 @@ I build hosting and monitoring platforms and run the Linux servers under them.
 
 **Open source**
 
-- [**dns-switcher**](https://github.com/Linuxmaster14/dns-switcher): switch between popular DNS servers in seconds <img src="https://img.shields.io/github/stars/Linuxmaster14/dns-switcher?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
-- [**telepipe**](https://github.com/Linuxmaster14/telepipe): send messages to Telegram from the command line <img src="https://img.shields.io/github/stars/Linuxmaster14/telepipe?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
-- [**yt-playlist-downloader**](https://github.com/Linuxmaster14/yt-playlist-downloader): batch download YouTube playlists, organized by channel <img src="https://img.shields.io/github/stars/Linuxmaster14/yt-playlist-downloader?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
-- [**iran-docker**](https://github.com/Linuxmaster14/iran-docker): simpler Docker usage on Iranian servers <img src="https://img.shields.io/github/stars/Linuxmaster14/iran-docker?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
-- [**TGForwarder**](https://github.com/Linuxmaster14/TGForwarder): self-hosted Telegram message forwarding <img src="https://img.shields.io/github/stars/Linuxmaster14/TGForwarder?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
-- [**where-to-launch**](https://github.com/Linuxmaster14/where-to-launch): places to launch and promote your startup, with traffic data where available <img src="https://img.shields.io/github/stars/Linuxmaster14/where-to-launch?style=flat&label=%E2%98%85&color=2563eb" alt="Stars" align="top">
+- [**dns-switcher**](https://github.com/Linuxmaster14/dns-switcher): switch between popular DNS servers in seconds · 130 ⭐
+- [**telepipe**](https://github.com/Linuxmaster14/telepipe): send messages to Telegram from the command line · 103 ⭐
+- [**yt-playlist-downloader**](https://github.com/Linuxmaster14/yt-playlist-downloader): batch download YouTube playlists, organized by channel · 103 ⭐
+- [**iran-docker**](https://github.com/Linuxmaster14/iran-docker): simpler Docker usage on Iranian servers · 78 ⭐
+- [**TGForwarder**](https://github.com/Linuxmaster14/TGForwarder): self-hosted Telegram message forwarding · 55 ⭐
+- [**where-to-launch**](https://github.com/Linuxmaster14/where-to-launch): places to launch and promote your startup, with traffic data where available · 8 ⭐
 - **WordPress plugins:** [Magic API Email](https://wordpress.org/plugins/magic-api-email/) and [Backup Restore and Migration](https://wordpress.org/plugins/magicwp-backup-restore-migration/)
 
 **AI & integrations** (official Claude Code plugins)
